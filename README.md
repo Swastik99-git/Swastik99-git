@@ -1,10 +1,10 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:6a11cb,100:2575fc&height=220&section=header&text=Swastik%20Biswal&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20Enthusiast&descAlignY=55&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:6a11cb,100:2575fc&height=220&section=header&text=Swastik%20Biswal&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=55&descSize=18"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4500&pause=1200&color=8A63FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Swastik+%F0%9F%91%8B;Full+Stack+Developer+(MERN);Building+Real-Time+%26+Scalable+Apps;Open+to+Software+Developer+Roles!" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4500&pause=1200&color=8A63FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Swastik+%F0%9F%91%8B;Full+Stack+Developer;Building+Real-Time+%26+Scalable+Apps;Open+to+Software+Developer+Roles!" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -37,8 +37,6 @@
 <br/>
 <img src="https://skillicons.dev/icons?i=supabase,tailwind,git,github,postman,vscode&theme=dark&perline=11" />
 
-
-
 <br/><br/>
 
 <img src="https://img.shields.io/badge/JWT_Authentication-black?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
@@ -58,7 +56,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 MCA Graduate & Full Stack Developer (MERN)
+- 🎓 MCA Graduate & Full Stack Developer
 - 💻 Building scalable full-stack applications, REST APIs and real-time systems
 - ⚡ Core Stack: MongoDB, Express.js, React.js, Node.js, JWT & Socket.IO
 - 🚀 Currently learning **Next.js, React Native & DSA**
@@ -138,6 +136,68 @@ Travel discovery platform where users can share and explore locations.
 </a>
 
 <a href="https://github.com/Swastik99-git/place-explorerr">
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+## 🏏 Village Cricket — Cricket Management Platform
+
+A cricket-focused web application for managing local cricket activities, teams and matches.
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss"/>
+
+- 🏏 Cricket match management
+- 👥 Player and team management
+- 📊 Match scorecard functionality
+- 🔐 User authentication
+- 📱 Responsive UI
+
+<br/>
+
+<a href="https://village-cricket-pink.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Swastik99-git/village-cricket">
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%">
+
+## 🏍️ Cafe Racer — Motorcycle Landing Page
+
+A modern cafe racer motorcycle website featuring immersive visuals, smooth scrolling and a premium design.
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss"/>
+
+- 🏍️ Premium cafe racer-inspired design
+- 🎨 Immersive motorcycle visuals
+- ✨ Smooth scrolling and animations
+- 📱 Responsive user interface
+- ⚡ Modern React and TypeScript architecture
+
+<br/>
+
+<a href="https://cafe-racer-self.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Swastik99-git/cafe-racer">
 <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
