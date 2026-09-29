@@ -255,6 +255,10 @@ A modern cafe racer motorcycle website featuring immersive visuals, smooth scrol
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
+<a href="https://dev.to/swastikbiswal">
+<img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"/>
+</a>
+
 <a href="https://github.com/Swastik99-git">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
@@ -262,6 +266,7 @@ A modern cafe racer motorcycle website featuring immersive visuals, smooth scrol
 <a href="mailto:swastikbiswal.work@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 
 <br/><br/>
 
