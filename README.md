@@ -14,36 +14,36 @@
 </p>
 
 <a href="https://portfolio-swastik-six.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Now-6a11cb?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Now-6a11cb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-
+&nbsp;
 <a href="https://www.linkedin.com/in/swastik-biswal-b691592a6">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
+&nbsp;
 <a href="mailto:swastikbiswal.work@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
 
-----
+---
 
-# 🛠️ Tech Stack.
+# 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgresql,mysql&theme=dark&perline=11" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgresql,mysql&theme=dark&perline=11" alt="Frontend and Backend Technologies"/>
 <br/>
-<img src="https://skillicons.dev/icons?i=supabase,tailwind,git,github,postman,vscode&theme=dark&perline=11" />
+<img src="https://skillicons.dev/icons?i=supabase,tailwind,git,github,postman,vscode&theme=dark&perline=11" alt="Tools and Technologies"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/JWT_Authentication-black?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/bcrypt-3178C6?style=flat-square&logo=letsencrypt&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.IO-black?style=flat-square&logo=socket.io&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-black?style=flat-square&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT_Authentication-black?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT Authentication"/>
+<img src="https://img.shields.io/badge/bcrypt-3178C6?style=flat-square&logo=letsencrypt&logoColor=white" alt="bcrypt"/>
+<img src="https://img.shields.io/badge/Socket.IO-black?style=flat-square&logo=socket.io&logoColor=white" alt="Socket.IO"/>
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
+<img src="https://img.shields.io/badge/Vercel-black?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 
 </div>
 
@@ -51,7 +51,6 @@
 
 <table>
 <tr>
-
 <td width="60%" valign="top">
 
 ## 🧑‍💻 About Me
@@ -61,17 +60,15 @@
 - ⚡ Core Stack: MongoDB, Express.js, React.js, Node.js, JWT & Socket.IO
 - 🚀 Currently learning **Next.js, React Native & DSA**
 - 🌱 Former Software Developer Intern at **Parnasoft Technology Pvt. Ltd.**
-- 🎯 Open to Software Developer / Full Stack Developer opportunities.
+- 🎯 Open to Software Developer / Full Stack Developer opportunities
 - 📫 Reach me at **swastikbiswal.work@gmail.com**
 
 </td>
+<td width="40%" align="center" valign="middle">
 
-<td width="40%" align="center">
-
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="100%"/>
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="100%" alt="Developer coding animation"/>
 
 </td>
-
 </tr>
 </table>
 
@@ -80,19 +77,17 @@
 # 🚀 Featured Projects
 
 <table>
-
 <tr>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 ## 💬 Chatty — Real-Time Messaging Platform
 
 Full-stack real-time chat application with secure authentication and instant messaging.
 
-<img src="https://img.shields.io/badge/MERN-Stack-6a11cb?style=flat-square"/>
-<img src="https://img.shields.io/badge/Socket.IO-Realtime-black?style=flat-square&logo=socket.io"/>
-<img src="https://img.shields.io/badge/JWT-Auth-orange?style=flat-square&logo=jsonwebtokens"/>
-<img src="https://img.shields.io/badge/TailwindCSS-DaisyUI-38BDF8?style=flat-square&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/MERN-Stack-6a11cb?style=flat-square" alt="MERN"/>
+<img src="https://img.shields.io/badge/Socket.IO-Realtime-black?style=flat-square&logo=socket.io" alt="Socket.IO"/>
+<img src="https://img.shields.io/badge/JWT-Auth-orange?style=flat-square&logo=jsonwebtokens" alt="JWT"/>
+<img src="https://img.shields.io/badge/TailwindCSS-DaisyUI-38BDF8?style=flat-square&logo=tailwindcss" alt="Tailwind CSS and DaisyUI"/>
 
 - ⚡ Instant real-time messaging
 - 🔐 JWT Authentication
@@ -103,25 +98,24 @@ Full-stack real-time chat application with secure authentication and instant mes
 <br/>
 
 <a href="https://fullstack-chat-app-3-vm02.onrender.com">
-<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/Swastik99-git/fullstack-chat-app">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 </td>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 ## 🌍 Find Your Place — Location Sharing Platform
 
 Travel discovery platform where users can share and explore locations.
 
-<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss" alt="Tailwind CSS"/>
 
 - 🗺️ Interactive maps
 - 🔄 CRUD operations
@@ -132,29 +126,27 @@ Travel discovery platform where users can share and explore locations.
 <br/>
 
 <a href="https://place-explorerr.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/Swastik99-git/place-explorerr">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 </td>
-
 </tr>
 
 <tr>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 ## 🏏 Village Cricket — Cricket Management Platform
 
 A cricket-focused web application for managing local cricket activities, teams and matches.
 
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss" alt="Tailwind CSS"/>
 
 - 🏏 Cricket match management
 - 👥 Player and team management
@@ -165,25 +157,24 @@ A cricket-focused web application for managing local cricket activities, teams a
 <br/>
 
 <a href="https://village-cricket-pink.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/Swastik99-git/village-cricket">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 </td>
-
-<td width="50%">
+<td width="50%" valign="top">
 
 ## 🏍️ Cafe Racer — Motorcycle Landing Page
 
 A modern cafe racer motorcycle website featuring immersive visuals, smooth scrolling and a premium design.
 
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38BDF8?style=flat-square&logo=tailwindcss" alt="Tailwind CSS"/>
 
 - 🏍️ Premium cafe racer-inspired design
 - 🎨 Immersive motorcycle visuals
@@ -194,17 +185,15 @@ A modern cafe racer motorcycle website featuring immersive visuals, smooth scrol
 <br/>
 
 <a href="https://cafe-racer-self.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/Swastik99-git/cafe-racer">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
 </a>
 
 </td>
-
 </tr>
-
 </table>
 
 ---
@@ -227,17 +216,41 @@ A modern cafe racer motorcycle website featuring immersive visuals, smooth scrol
 
 # 📊 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=Swastik99-git&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Swastik99-git&theme=tokyonight&hide_border=true" height="165"/>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Swastik99-git&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
+    alt="Swastik's GitHub Stats"
+    height="180"
+  />
+  &nbsp;
+  <img
+    src="https://streak-stats.demolab.com?user=Swastik99-git&theme=tokyonight&hide_border=true"
+    alt="Swastik's GitHub Streak"
+    height="180"
+  />
+</p>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swastik99-git&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swastik99-git&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Most Used Languages"
+    height="180"
+  />
+</p>
 
-<br/><br/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Swastik99-git&theme=tokyo-night&hide_border=true" width="100%"/>
+<h3 align="center">📈 Contribution Activity</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Swastik99-git&theme=tokyo-night&hide_border=true&area=true"
+    alt="GitHub Contribution Activity Graph"
+    width="95%"
+  />
+</p>
 
 </div>
 
@@ -247,31 +260,32 @@ A modern cafe racer motorcycle website featuring immersive visuals, smooth scrol
 
 # 🤝 Connect With Me
 
-<a href="https://portfolio-swastik-six.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-6a11cb?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://portfolio-swastik-six.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-6a11cb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/swastik-biswal-b691592a6">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://dev.to/swastikbiswal">
+    <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="DEV.to"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Swastik99-git">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="mailto:swastikbiswal.work@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
 
-<a href="https://www.linkedin.com/in/swastik-biswal-b691592a6">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<br/>
 
-<a href="https://dev.to/swastikbiswal">
-<img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Swastik99-git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:swastikbiswal.work@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-
-<br/><br/>
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Inspirational Quote"/>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:6a11cb,100:0f2027&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:6a11cb,100:0f2027&height=120&section=footer" alt="Footer"/>
