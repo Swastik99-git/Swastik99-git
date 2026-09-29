@@ -198,17 +198,17 @@ A modern cafe racer motorcycle website featuring immersive visuals, smooth scrol
 
 ---
 
+
 # 💼 Experience
 
 ### 👨‍💻 Software Developer Intern
+**Parnasoft Technology Pvt. Ltd.** | *June 2024 – August 2024*
 
-**Parnasoft Technology Pvt. Ltd.**  
-**June 2024 – August 2024**
-
-- Developed RESTful APIs using Node.js & Express.js
-- Designed optimized MongoDB database schemas
-- Worked on authentication and backend modules
-- Collaborated in an Agile development environment
+- Developed and maintained **RESTful APIs** using Node.js and Express.js for backend application functionality.
+- Designed and optimized **MongoDB schemas** to support efficient data storage and retrieval.
+- Implemented **authentication and backend modules**, focusing on secure and reliable application functionality.
+- Collaborated with the development team in an **Agile environment**, contributing to development tasks, debugging, and code improvements.
+- Gained hands-on experience in **backend development, API integration, database management, and collaborative software development**.
 
 ---
 
