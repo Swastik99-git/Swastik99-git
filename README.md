@@ -216,41 +216,17 @@ A modern cafe racer motorcycle website featuring immersive visuals, smooth scrol
 
 # 📊 GitHub Analytics
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Swastik99-git&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
-    alt="Swastik's GitHub Stats"
-    height="180"
-  />
-  &nbsp;
-  <img
-    src="https://streak-stats.demolab.com?user=Swastik99-git&theme=tokyonight&hide_border=true"
-    alt="Swastik's GitHub Streak"
-    height="180"
-  />
-</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Swastik99-git&theme=tokyonight" alt="Swastik's GitHub Profile Details" width="95%"/>
 
 <br/>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swastik99-git&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Most Used Languages"
-    height="180"
-  />
-</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Swastik99-git&theme=tokyonight" alt="Swastik's GitHub Stats" height="180"/>
+&nbsp;
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Swastik99-git&theme=tokyonight" alt="Most Used Languages" height="180"/>
 
 <br/>
 
-<h3 align="center">📈 Contribution Activity</h3>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Swastik99-git&theme=tokyo-night&hide_border=true&area=true"
-    alt="GitHub Contribution Activity Graph"
-    width="95%"
-  />
-</p>
+<img src="https://streak-stats.demolab.com?user=Swastik99-git&theme=tokyonight&hide_border=true" alt="Swastik's GitHub Streak" height="180"/>
 
 </div>
 
