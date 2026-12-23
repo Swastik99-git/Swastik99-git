@@ -80,6 +80,66 @@
 <tr>
 <td width="50%" valign="top">
 
+## 📬 InboxIQ — AI Job-Search Inbox
+
+AI app that sorts job-search emails by priority, pulls out deadlines and action items, and drafts replies.
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+
+- 🎯 Category, priority and draft reply for every email
+- ✅ JSON-schema outputs checked with Zod, with automatic retries
+- 📊 Prompt versions scored on 20 labelled emails
+- 🔒 Read-only Gmail import, processed by a local AI model
+- ⚙️ Bulk mode and GitHub Actions CI
+
+<br/>
+
+<a href="https://inboxiq-beta.vercel.app">
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
+</a>
+&nbsp;
+<a href="https://github.com/Swastik99-git/inboxiq">
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+## 🤖 Pocket Assistant — Streaming AI Chat
+
+ChatGPT-style chat app that streams replies word by word and remembers your conversations.
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+
+- ⚡ Streaming replies with a Stop button
+- 🧠 Conversation memory and saved chats
+- 🎭 Personas: Tutor, Code Reviewer, Interview Coach
+- 🔀 Local and cloud AI models
+- 🌗 Dark mode and responsive UI
+
+<br/>
+
+<a href="https://pocket-assistant1.vercel.app">
+<img src="https://img.shields.io/badge/Live%20Demo-2575fc?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
+</a>
+&nbsp;
+<a href="https://github.com/Swastik99-git/pocket-assistant">
+<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
 ## 💬 Chatty — Real-Time Messaging Platform
 
 Full-stack real-time chat application with secure authentication and instant messaging.
